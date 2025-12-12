@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MHM.DEV</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Load Tailwind CSS for styling and responsiveness -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for vector icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-[var(--primary-bg)] shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-2 font-bold text-xl text-white">
+                    <span class="text-accent" data-lucide="gem"></span>
+                    <span>MHM.dev</span>
+                </a>
+
+                <!-- Nav Links (Desktop) -->
+                <div class="hidden sm:flex space-x-8 text-sm font-medium">
+                    <a href="#home" class="text-accent hover:text-white transition duration-300">Home</a>
+                    <a href="#portfolio" class="hover:text-accent transition duration-300">Portfolio</a>
+                    <a href="#testimonial" class="hover:text-accent transition duration-300">Testimonial</a>
+                    <a href="#about" class="hover:text-accent transition duration-300">About</a>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="hover:text-accent transition duration-300" aria-label="LinkedIn">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="hover:text-accent transition duration-300" aria-label="Instagram">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="hover:text-accent transition duration-300" aria-label="Twitter">
+                        <i data-lucide="twitter" class="w-5 h-5"></i>
+                    </a>
+                    <button class="sm:hidden p-1 rounded-md hover:bg-secondary transition duration-300" aria-label="Toggle Menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+            
+            <!-- Hero Left: Introduction -->
+            <div class="lg:col-span-1 space-y-6 order-2 lg:order-1">
+                <p class="text-lg font-medium tracking-widest uppercase">I'm</p>
+                <h1 class="text-6xl sm:text-7xl font-extrabold leading-tight text-white">
+                    Muhammad Hussain Memon 
+                </h1>
+                <div class="h-1 w-20 bg-accent rounded-full"></div>
+                <p class="text-gray-400 max-w-sm">
+                    A freelancer who provides services for digital programming and design content needs, for all businesses with more than 10 years of experience.
+                </p>
+                <a href="#" class="inline-block px-6 py-3 bg-accent text-primary-bg font-bold rounded-lg shadow-xl hover:opacity-90 transition duration-300">
+                    HIRE ME
+                </a>
+            </div>
+
+            <!-- Hero Center: Image -->
+            <div class="lg:col-span-1 flex justify-center order-1 lg:order-2">
+                <div class="relative p-4 rounded-full bg-secondary">
+                    <div class="w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden shadow-2xl">
+                        <!-- Placeholder Image - Replace with actual photo -->
+                        <img src="./images/my profile.png" 
+                             alt="James Adams professional headshot" 
+                             class="object-cover w-full h-full transform scale-105"
+                             >
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Right: Services -->
+            <div class="lg:col-span-1 space-y-6 order-3 lg:order-3">
+                <p class="text-accent text-sm font-semibold tracking-widest uppercase">Services</p>
+                <p class="text-white text-xl font-bold max-w-xs">
+                    Let's build quality products in programming and design with my services
+                </p>
+                <a href="#portfolio" class="text-accent hover:underline flex items-center space-x-1">
+                    <span>show more</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+                
+                <!-- Social Icons Right -->
+                <div class="s-icons flex space-x-3 pt-4">
+                    <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-secondary hover:bg-accent transition duration-300 group" aria-label="Dribbble">
+                        <i data-lucide="dribbble" class="w-5 h-5 text-accent group-hover:text-primary-bg"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-secondary hover:bg-accent transition duration-300 group" aria-label="Twitter">
+                        <i data-lucide="twitter" class="w-5 h-5 text-accent group-hover:text-primary-bg"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-secondary hover:bg-accent transition duration-300 group" aria-label="Instagram">
+                        <i data-lucide="instagram" class="w-5 h-5 text-accent group-hover:text-primary-bg"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-secondary hover:bg-accent transition duration-300 group" aria-label="GitHub">
+                        <i data-lucide="github" class="w-5 h-5 text-accent group-hover:text-primary-bg"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos/Partners Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 -mt-8 mb-16">
+        <div class="bg-secondary p-4 sm:p-6 rounded-xl shadow-2xl flex flex-wrap justify-around items-center space-y-4 sm:space-y-0">
+            <!-- Client Logo Item -->
+            <div class="c-logos flex items-center space-x-2 text-xl font-semibold text-gray-300 hover:text-white transition duration-300">
+                <span data-lucide="meta" class="w-6 h-6 text-blue-500"></span>
+                <span class="icons">Meta</span>
+            </div>
+            <div class="c-logos flex items-center space-x-2 text-xl font-semibold text-gray-300 hover:text-white transition duration-300">
+                <span data-lucide="globe" class="w-6 h-6 text-green-500"></span>
+                <span class="icons">Google</span>
+            </div>
+            <div class="c-logos flex items-center space-x-2 text-xl font-semibold text-gray-300 hover:text-white transition duration-300">
+                <span data-lucide="linkedin" class="w-6 h-6 text-blue-600"></span>
+                <span class="icons">Linked<span class="text-accent">In</span></span>
+            </div>
+            <div class="c-logos flex items-center space-x-2 text-xl font-semibold text-gray-300 hover:text-white transition duration-300">
+                <span data-lucide="message-square" class="w-6 h-6 text-red-500"></span>
+                <span class="icons">slack</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Can I Do For Your Needs (Services & Stats) Section -->
+    <section id="portfolio" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            
+            <!-- Left: Text and Statistics -->
+            <div class="lg:col-span-1 space-y-10">
+                <div class="space-y-4">
+                    <h2 class="text-4xl sm:text-5xl font-extrabold text-white">
+                        What Can I Do For Your Needs
+                    </h2>
+                    <p class="text-gray-400 max-w-md">
+                        It is easier to entrust the work to the experts because they are able to provide the best results with reliable quality.
+                    </p>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-2 gap-y-8">
+                    <!-- Stat 1 -->
+                    <div class="space-y-1">
+                        <p class="text-4xl font-extrabold text-accent">250+</p>
+                        <p class="text-gray-400 text-sm">Project Completed</p>
+                    </div>
+                    <!-- Stat 2 -->
+                    <div class="space-y-1">
+                        <p class="text-4xl font-extrabold text-accent">100+</p>
+                        <p class="text-gray-400 text-sm">Community Network</p>
+                    </div>
+                    <!-- Stat 3 -->
+                    <div class="space-y-1">
+                        <p class="text-4xl font-extrabold text-accent">30+</p>
+                        <p class="text-gray-400 text-sm">Total Clients</p>
+                    </div>
+                    <!-- Stat 4 -->
+                    <div class="space-y-1">
+                        <p class="text-4xl font-extrabold text-accent">10+</p>
+                        <p class="text-gray-400 text-sm">Total Award</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Service Cards List -->
+            <div class="lg:col-span-1 space-y-6">
+                
+                <!-- Service Card Item 1: UI/UX Design -->
+                <a href="#" class="group flex items-center justify-between p-4 bg-secondary rounded-xl hover:shadow-xl hover:ring-2 ring-accent transition duration-300">
+                    <div class="flex items-center space-x-4">
+                        <!-- Placeholder image for service -->
+                        <img src="https://img.freepik.com/premium-vector/gradient-ui-ux-design-illustration_23-2151514787.jpg?semt=ais_hybrid&w=740&q=80" alt="UI/UX Design" class="w-16 h-16 rounded-lg object-cover">
+                        <div>
+                            <p class="text-xl font-semibold text-white group-hover:text-accent transition duration-300">UI/UX Design</p>
+                            <p class="text-gray-400 text-sm">117 Project</p>
+                        </div>
+                    </div>
+                    <i data-lucide="arrow-right" class="w-6 h-6 text-accent group-hover:translate-x-1 transition duration-300"></i>
+                </a>
+
+                <!-- Service Card Item 2: Front End Develop -->
+                <a href="#" class="group flex items-center justify-between p-4 bg-secondary rounded-xl hover:shadow-xl hover:ring-2 ring-accent transition duration-300">
+                    <div class="flex items-center space-x-4">
+                        <!-- Placeholder image for service -->
+                        <img src="https://t3.ftcdn.net/jpg/05/31/71/02/360_F_531710260_ByieqNe7Ut6QBHgIR7xgdsxH7gICrHr1.jpg" alt="Front End Develop" class="w-16 h-16 rounded-lg object-cover">
+                        <div>
+                            <p class="text-xl font-semibold text-white group-hover:text-accent transition duration-300">Front End Develop</p>
+                            <p class="text-gray-400 text-sm">84 Project</p>
+                        </div>
+                    </div>
+                    <i data-lucide="arrow-right" class="w-6 h-6 text-accent group-hover:translate-x-1 transition duration-300"></i>
+                </a>
+
+                <!-- Service Card Item 3: Mobile App Develop -->
+                <a href="#" class="group flex items-center justify-between p-4 bg-secondary rounded-xl hover:shadow-xl hover:ring-2 ring-accent transition duration-300">
+                    <div class="flex items-center space-x-4">
+                        <!-- Placeholder image for service -->
+                        <img src="https://riseuplabs.com/wp-content/uploads/2021/07/mobile-application-development-guidelines-riseuplabs.jpg" alt="Mobile App Develop" class="w-16 h-16 rounded-lg object-cover">
+                        <div>
+                            <p class="text-xl font-semibold text-white group-hover:text-accent transition duration-300">Mobile App Develop</p>
+                            <p class="text-gray-400 text-sm">92 Project</p>
+                        </div>
+                    </div>
+                    <i data-lucide="arrow-right" class="w-6 h-6 text-accent group-hover:translate-x-1 transition duration-300"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Placeholder for remaining content) -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-gray-500 text-sm">
+        <p> &copy; MHM.DEV. 2025 All rights reserved.</p>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

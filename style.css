@@ -1,0 +1,24 @@
+/* Define custom colors and font based on the image's dark theme */
+        :root {
+            --primary-bg: #282531; /* Deep Charcoal/Dark Purple */
+            --secondary-bg: #33303a; /* Slightly lighter for cards/containers */
+            --accent-color: #fcd34d; /* Amber/Gold */
+            --text-light: #e5e7eb; /* Light Gray */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-light);
+        }
+        .text-accent {
+            color: var(--accent-color);
+        }
+        .bg-secondary {
+            background-color: var(--secondary-bg);
+        }
+        .c-logos{
+            background-color: rgb(39, 37, 37);
+            width: 150px;
+            height: 50px;
+            border-radius:10px ;
+        }
